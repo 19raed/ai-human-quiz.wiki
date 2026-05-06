@@ -1,0 +1,1 @@
+we finish of ai human 1.1 but we said will publish on 2026 mon 7 day 10 the updates we maid: real ai all monday + new quiz sign in button and instail no wifi play create your own quiz . made with https://manus.im/
